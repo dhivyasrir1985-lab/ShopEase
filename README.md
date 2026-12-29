@@ -70,11 +70,3 @@ Open the Vite URL shown in the terminal.
 | POST | `/api/auth/register` | Register |
 | POST | `/api/auth/login` | Login |
 | GET | `/api/auth/me` | Check logged-in user |
-
-## Before submission
-- Replace the demo product images/text if your instructor expects original content.
-- Test registration/login and product loading locally.
-- Add your own screenshots to the submission report.
-- Never upload `.env` or real secrets to GitHub.
-- Deploy the backend and frontend separately; set `CLIENT_URL` and `VITE_API_URL` to the deployed URLs.
-- Do not claim payment processing: this practice project does not collect payments.
